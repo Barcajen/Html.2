@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You ❤️</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+      font-family: 'Arial', sans-serif; overflow: hidden;
+    }
+    .container { text-align: center; padding: 20px; }
+    h1 { font-size: 2.5em; color: #fff; margin-bottom: 30px; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+    .buttons { position: relative; height: 60px; }
+    button {
+      padding: 15px 40px; font-size: 1.2em; border: none; border-radius: 50px;
+      cursor: pointer; transition: 0.3s; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    #yesBtn { background: #4CAF50; color: white; margin-right: 20px; }
+    #yesBtn:hover { transform: scale(1.1); background: #45a049; }
+    #noBtn { background: #f44336; color: white; position: absolute; }
+    #noBtn:hover { background: #da190b; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Do you love me? ❤️</h1>
+    <div class="buttons">
+      <button id="yesBtn">YES</button>
+      <button id="noBtn">NO</button>
+    </div>
+  </div>
+  <script>
+    const noBtn = document.getElementById('noBtn');
+    const yesBtn = document.getElementById('yesBtn');
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+      const y = Math
